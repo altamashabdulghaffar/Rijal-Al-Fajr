@@ -1,0 +1,128 @@
+@font-face{font-family:Jakarta;src:url(assets/jakarta.woff2);font-weight:200 800;font-display:swap}
+@font-face{font-family:Naskh;src:url(assets/naskh.woff2);font-display:swap}
+:root{--bg-app:#f5f7f4;--bg-sidebar:#103c35;--bg-muted:#f1f6f3;--border-color:#dfe8e3;--text-muted:#596e69;--text-main:#163630;--accent:#08775f;--shadow-card:0 4px 12px #193f3505;--gold:#ffda94;color-scheme:light}
+html[data-theme=dark]{--bg-app:#0c1e1d;--bg-card:#132c29;--bg-sidebar:#0c2926;--bg-muted:#1b3733;--border-color:#294742;--text-muted:#abc3ba;--text-main:#f3f7f4;--accent:#83dfbf;color-scheme:dark}
+html,body{font-family:Jakarta,Naskh,sans-serif}
+.font-arabic,[lang=ur] body,[lang=ar] body{font-family:Naskh,Jakarta,serif}
+[dir=rtl] :is(.text-xs,.nav-btn,.text-sm){font-size:1rem;line-height:1.6}
+[dir=rtl] :is(.badge-pill,.bottom-nav-btn){font-size:.85rem}
+[dir=rtl] *{letter-spacing:0}
+[dir=rtl] :is(.lucide-chevron-right,.lucide-arrow-right){transform:rotate(180deg)}
+:focus-visible{outline:3px solid #d59939;outline-offset:3px}
+button,label,input,select{touch-action:manipulation}
+button:not(:disabled):active{scale:.98}
+button:disabled{cursor:default}
+main,.card,#modal-box{overflow-wrap:anywhere}
+.card{border-radius:20px}
+.card h3,.card h4{letter-spacing:-.015em}
+input,select,form>*,main *:is(.grid,.flex)>*{min-width:0}
+.input-field{font-size:.9rem;min-height:42px}
+.input-field:focus{border-color:var(--accent)}
+.btn-primary{background:#086951}
+.btn-gold,.gold-gradient{background:linear-gradient(125deg,#ffdc90,#e5ad57)}
+.btn-primary,.btn-outline,.btn-gold{min-height:36px}
+:is(.btn-primary,.btn-outline,.btn-gold,.slot,button.card-muted):hover{border-color:var(--accent);box-shadow:0 4px 10px #123d3512}
+.text-emerald-700{color:var(--accent)}
+[data-theme=dark] :is(.text-rose-600,.text-rose-700):not([class*=bg-rose]){color:#ffa0a8}
+[data-theme=dark] :is(.text-amber-600,.text-amber-700):not([class*=bg-amber]){color:#f5c376}
+[data-theme=dark] .text-emerald-800:not(.bg-emerald-100){color:#85dcb7}
+.hero-gradient.islamic-pattern{background:radial-gradient(ellipse at 95% 20%,#2c7b69,transparent 60%),#103e36}
+.hero-gradient :is(.text-amber-300,.text-amber-200),#sidebar .text-amber-300{color:var(--gold)}
+#sidebar{width:238px;padding:20px 15px 14px;background-image:radial-gradient(ellipse at 80% 0%,#195448,transparent 52%)!important}
+.brand{padding:4px 6px 16px}
+.brand h1{color:white!important;font-size:1.1rem}
+.brand>div:first-child{border-radius:14px}
+#sidebar-tagline{color:#b3cec6;margin-top:2px}
+.nav-btn{color:#c9ddd7;font-weight:500;font-size:.825rem;padding:11px 14px;gap:14px}
+.nav-btn svg{height:18px;width:18px;stroke-width:1.7}
+.nav-btn.active{border:none;background:#ffffff19;color:var(--gold);font-weight:700}
+.nav-btn.active:after{content:"";margin-inline-start:auto;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.nav-btn:nth-child(10),.nav-btn:nth-child(12){margin-top:18px;position:relative}
+.nav-btn:nth-child(10):before,.nav-btn:nth-child(12):before{position:absolute;top:-10px;content:"";height:1px;width:90%;background:#ffffff18}
+#sidebar>div:last-child{margin-top:8px;padding-top:10px}
+header>div{height:68px!important}
+header button[title]{background:var(--bg-card)!important;min-height:38px;border-radius:12px}
+header button[title] svg{width:17px;height:17px}
+header kbd{border-radius:5px;padding:2px 5px;background:var(--bg-muted);font:11px Jakarta}
+#page-title{letter-spacing:-.03em}
+.welcome,.prayer-name,.eyebrow,.counting,.hero-action,.location,.slot div,.slot small{display:flex;align-items:center;gap:.55rem}
+.welcome{justify-content:space-between;flex-wrap:wrap}
+.welcome h1{font-weight:750;letter-spacing:-.04em;font-size:clamp(1.25rem,2vw,1.7rem)}
+.welcome p,.location{font-size:.8rem;color:var(--text-muted);margin-top:.25rem}
+.welcome p span{margin:0 .4rem}
+.location{font-weight:600;background:var(--bg-card);padding:.65rem .85rem;border-radius:100px;border:1px solid var(--border-color);color:var(--text-main)}
+.location svg,.hero-action svg,.counting svg{width:16px;height:16px}
+.location svg:first-child{color:var(--accent)}
+.dawn{position:relative;isolation:isolate;overflow:hidden;border-radius:23px;background:#113d39;color:white;padding:2.1rem 2.35rem;display:flex;align-items:center;min-height:216px;box-shadow:0 8px 19px #0f342412}
+.landscape{position:absolute;inset:0;z-index:-1;background:url(assets/dawn.svg) right bottom / auto 100% no-repeat;mask-image:linear-gradient(to right,transparent 13%,#000 57%)}
+[dir=rtl] .landscape{transform:scaleX(-1)}
+.eyebrow{color:var(--gold);text-transform:uppercase;font-size:.77rem;letter-spacing:.13em;font-weight:700}
+.eyebrow svg{width:20px}
+.prayer-name{font-size:clamp(2.3rem,3.8vw,3.5rem);font-weight:700;letter-spacing:-.04em;gap:1.25rem;margin:.25rem 0 .7rem;line-height:1.4;flex-wrap:wrap}
+.prayer-name span{font-size:1.25rem;font-weight:500;letter-spacing:0;padding-inline-start:1.25rem;border-inline-start:1px solid #ffffff50}
+.counting{color:#dcebe7;font-size:.8rem}
+.counting b{font-size:1rem;font-variant-numeric:tabular-nums;color:var(--gold);letter-spacing:.05em}
+.hero-action{position:absolute;inset-inline-end:1.25rem;top:1.15rem;color:white;background:#072c2c91;backdrop-filter:blur(8px);border:1px solid #ffffff44;border-radius:24px;padding:.55rem .8rem;font-size:.75rem;font-weight:600}
+.hero-action svg:first-child{color:var(--gold);fill:#ffc66366}
+.schedule h3{font-size:1.1rem;font-weight:750;letter-spacing:-.025em}
+.prayer-row{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.slot{text-align:start;padding:1rem 1.2rem;border-radius:18px;background:var(--bg-card);border:1px solid var(--border-color);box-shadow:var(--shadow-card)}
+.slot div{font-size:.82rem;font-weight:650}
+.slot svg{color:var(--accent);width:19px;height:19px}
+.slot:nth-child(2) svg,.slot:nth-child(4) svg{color:#da9237}
+.slot strong{display:block;font-size:clamp(1rem,1.5vw,1.35rem);letter-spacing:-.025em;margin:.6rem 0;text-align:match-parent}
+.slot small{font-size:.71rem;font-weight:600;color:var(--text-muted);gap:6px}
+.status i{width:7px;height:7px;border-radius:50%;background:#9dafa8}
+.status.ontime i{background:#29bd92}.status.late i{background:#e59f37}.status.missed i{background:#df6270}
+.slot.next{background:#0d6755;color:white;border-color:#0d6755;box-shadow:0 6px 16px #0d675528}
+.slot.next svg,.slot.next small{color:var(--gold)}
+.next .pending i{background:var(--gold)}
+.lower{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.progress .progress-bar-bg{height:7px}
+.progress-bar-fill{background:#159a79}
+.meter:nth-child(even) .progress-bar-fill{background:#e2ae59}
+.actions button{flex-direction:row;justify-content:flex-start;gap:.7rem;padding:.57rem .8rem;border-radius:13px;background:var(--bg-app);border-color:transparent;text-align:start}
+.actions button svg{height:30px;width:30px;padding:6px;border-radius:10px;background:#d9eee6;color:#12795d;flex-shrink:0}
+.actions button:nth-child(4n+2) svg,.actions button:nth-child(4n+3) svg{background:#fceacb;color:#995b12}
+.reader-grid{display:grid;grid-template-columns:minmax(235px,1fr) 3fr;gap:16px}
+.reader-grid>div{grid-column:auto;min-width:0}
+.verse-pane{position:relative;overscroll-behavior:contain}
+.verse-pane p:not([dir]){direction:ltr}
+.verse-hit{display:flex;align-items:center;gap:1rem;width:100%;padding:.6rem;border-bottom:1px solid var(--border-color);justify-content:space-between}
+.verse-hit b{font-size:.78rem;flex-shrink:0}
+.verse-hit:hover{background:var(--bg-muted)}
+[data-action=tasbih-inc]{box-shadow:0 0 0 9px var(--bg-muted),0 8px 26px #13483b30;max-width:90%}
+#bottom-nav{padding-bottom:max(6px,env(safe-area-inset-bottom))}
+#toast-container{pointer-events:none;max-width:calc(100vw - 2rem)}
+#toast-container>*{pointer-events:none}
+@media(min-width:1200px){main#main-content,header>div{padding-inline:2.15rem}}
+@media(max-width:1150px){.landscape{background-size:78% auto;background-color:#185051;mask-image:linear-gradient(to right,transparent 23%,#000 66%)}.dawn{min-height:185px;padding:1.6rem}.slot{padding:.9rem}.lower{grid-template-columns:1fr 1fr}}
+@media(max-width:850px){.lower,.reader-grid{grid-template-columns:1fr}.reader-grid>div:first-child{max-height:210px}.landscape{background-size:auto 100%;mask-image:linear-gradient(to right,transparent 30%,#000 75%)}.prayer-row{gap:7px}.slot{padding:.8rem .6rem}}
+@media(max-width:640px){
+header>div{height:56px!important}header button[title]{min-height:34px}
+.welcome{gap:.2rem}.welcome p{font-size:.7rem}.location{background:none;padding:0;border:0;font-size:.73rem}
+.dawn{min-height:208px;align-items:flex-start;padding:1.25rem;border-radius:19px}
+.landscape{background-size:auto 81%;background-color:#185051;mask-image:linear-gradient(150deg,transparent 28%,#000 85%)}
+.prayer-name{font-size:2rem;gap:.6rem;margin:.3rem 0}.prayer-name span{font-size:1rem;padding-inline-start:.65rem}
+.eyebrow{font-size:.68rem}.counting{font-size:.72rem}.counting b{font-size:.9rem}
+.hero-action{inset-inline:auto;top:auto;bottom:1rem;font-size:.68rem;padding:.4rem .65rem}
+.prayer-row{grid-template-columns:repeat(6,1fr);gap:8px}
+.slot{grid-column:span 2;padding:.7rem;border-radius:15px}.slot:nth-child(n+4){grid-column:span 3}
+.slot strong{margin:.35rem 0;font-size:.95rem}.slot div{font-size:.73rem}.slot svg{width:16px}
+.schedule>p{font-size:.68rem}.card.p-5{padding:1rem}
+.actions button{padding:.5rem;gap:.45rem}
+#main-content{padding-bottom:6rem}
+#main-content[data-view=stats] .card{padding:.7rem}
+#main-content[data-view=stats] .flex.items-center.justify-between{flex-wrap:wrap;gap:8px}
+[dir=rtl] .slot div,[dir=rtl] .slot small{font-size:.9rem}
+}
+@media(max-width:380px){.slot{padding:.55rem}.slot strong{font-size:.82rem}.slot div{gap:4px}.actions button svg{width:24px;height:24px;padding:4px}#page-title{font-size:.83rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+[dir=rtl] .slot strong{text-align:right}
+[dir=rtl] .location,[dir=rtl] .eyebrow,[dir=rtl] .hero-action{font-size:.9rem}
+[dir=rtl] .welcome h1{letter-spacing:normal}
+[dir=rtl] [data-view=stats] .grid-cols-7{gap:2px}
+#mobile-drawer[inert]{visibility:hidden}
+[aria-pressed=true][data-action=toggle-bookmark] svg{fill:currentColor}
+[data-view=salah] [data-action=set-prayer]{min-height:36px}
+@media(max-width:480px){[data-view=salah] .grid-cols-7{gap:2px}[data-view=salah] .grid-cols-7>div{padding:5px 0}#modal-box{padding:1rem}}

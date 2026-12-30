@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Rijal Al-Fajr",
+  "short_name": "Al-Fajr",
+  "description": "Salah, Fajr discipline and daily worship",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#f4f8fc",
+  "background_color": "#f4f8fc",
+  "icons": [
+    {
+      "src": "assets/icon192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

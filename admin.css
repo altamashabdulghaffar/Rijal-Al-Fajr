@@ -1,0 +1,60 @@
+@font-face{font-family:Jakarta;src:url("assets/jakarta.woff2")}@font-face{font-family:Naskh;src:url("assets/naskh.woff2")}
+:root{--bg-card:#fff;--bg-muted:#f1f6fa;--border-color:#d9e5ee;--text-main:#18344b;--text-muted:#4c687f;--accent:#007366;--bg:#f5f8fb}
+[data-theme=dark]{--bg-card:#132b39;--bg-muted:#193746;--border-color:#244959;--text-main:#e5f4fa;--text-muted:#a6c6d1;--accent:#71e1ca;--bg:#0d202c;color-scheme:dark}
+body{background:var(--bg);color:var(--text-main);font-family:Jakarta,Naskh,sans-serif}
+[dir=rtl] body{font-family:Naskh,Jakarta,sans-serif;font-size:18px}
+#staff-root{min-height:100vh}
+#staff-root .hub{display:grid;grid-template-columns:250px minmax(0,1fr);gap:0;min-height:100vh}
+#staff-root .hub>aside{display:flex;flex-direction:column;gap:25px;padding:32px 20px;background:linear-gradient(170deg,#0e3142,#0c4348);color:#fff}
+#staff-root .gate-logo{font-size:19px;letter-spacing:0}
+#staff-root .gate-logo img{width:40px}
+.staff-brand small{display:block;color:#acdad7;padding-top:4px;font-size:12px}
+.staff-nav{display:grid;gap:5px}
+.staff-nav button.xbtn,.staff-logout button.xbtn{background:transparent;color:#d3e8ed;border:1px solid transparent;justify-content:flex-start;min-height:44px;gap:12px;font-weight:550;font-size:.88rem}
+.staff-nav button.xbtn.on,.staff-nav button.xbtn:hover,.staff-logout button.xbtn:hover{background:#205964;color:white;border-color:#338484}
+.staff-nav button.xbtn.on svg{color:#8bf4da}
+.staff-logout{margin-top:auto;border-top:1px solid #ffffff30;padding-top:14px;overflow-wrap:anywhere}
+.staff-logout small{color:#bee4e6}
+.staff-logout button{width:100%}
+.staff-area{padding:28px clamp(20px,4vw,72px) 60px;min-width:0;max-width:1520px;width:100%;margin-inline:auto}
+.staff-area>div{margin-bottom:20px}
+.staff-bar,.staff-title{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.staff-bar{padding-bottom:18px;border-bottom:1px solid var(--border-color)}
+.staff-role{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--accent)}
+.staff-role svg{width:20px}
+.staff-title h1{font-size:clamp(25px,3vw,36px);font-weight:800;letter-spacing:-.025em}
+.staff-area .card{background:var(--bg-card);border:1px solid var(--border-color);border-radius:19px;box-shadow:0 8px 22px #162e4405;overflow-wrap:anywhere}
+.staff-area .hub-tiles .card{border-top:4px solid var(--accent);gap:6px}
+.staff-area .hub-tiles .card:nth-child(2){border-top-color:#78bce2}
+.staff-area .hub-tiles .card:nth-child(3){border-top-color:#9a9be4}
+.staff-area .hub-tiles .card:last-child{border-top-color:#edb65f}
+.staff-area .hub-tiles h2{font-size:32px;font-weight:750;color:var(--text-main)}
+.staff-area .hub-tiles small{font-size:14px}
+.staff-area .input-field{background:var(--bg-card);color:var(--text-main);border-radius:11px;padding:12px;border:1px solid var(--border-color)}
+.staff-area .hub-form{max-width:780px}
+.staff-area .xbtn.on{background:#007366;color:white}
+.staff-area .hub-entry+.hub-entry{margin:0}
+.staff-area #hub-message:not(:empty){background:var(--bg-card);padding:12px 16px;border-radius:12px}
+.staff-area #hub-message.xwarn{color:#c64530}
+@media(max-width:900px){
+#staff-root .hub{display:block}
+#staff-root .hub>aside{padding:16px;display:grid;gap:12px;grid-template-columns:minmax(0,1fr) auto}
+.staff-nav{grid-column:1/-1;display:flex;overflow:auto;grid-row:2;scrollbar-width:thin}
+.staff-nav button.xbtn{flex-shrink:0}
+.staff-logout{border:0;margin:0;padding:0;align-self:center}
+.staff-logout small{display:none}
+.staff-area{padding:18px 14px 40px}
+.staff-area .hub-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.staff-area .hub-tiles .card{padding:14px}
+.staff-bar{font-size:13px}
+.staff-brand small{display:none}
+#staff-root .gate-logo{font-size:16px}
+}
+.staff-nav .xbtn svg,.staff-logout .xbtn svg{color:#9dd8d8}
+@media(min-width:901px){
+  #staff-root .hub>aside{position:sticky;top:0;height:100vh;overflow-y:auto}
+  #staff-root .hub{background:linear-gradient(to right,#0c4348 250px,transparent 250px)}
+  [dir=rtl] #staff-root .hub{background:linear-gradient(to left,#0c4348 250px,transparent 250px)}
+}
+
+.enrol summary,.staff-area .xpanel h2{display:flex;align-items:center;gap:9px;color:var(--accent);font-weight:700}.enrol summary{cursor:pointer;background:var(--bg-muted);padding:13px;border-radius:12px}.enrol summary:after{content:"＋";margin-inline-start:auto}.enrol[open] summary:after{content:"−"}.enrol img{margin:auto;max-width:100%}.enrol code{display:block;text-align:center;font-size:13px;overflow-wrap:anywhere}.staff-area .xpanel h2{font-size:1.15rem}.staff-area>p{line-height:1.7;margin-block:12px}.staff-brand{overflow-wrap:anywhere}
