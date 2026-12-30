@@ -1,0 +1,36 @@
+<svg viewBox="0 0 920 270" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#185051"/><stop offset=".32" stop-color="#478080"/><stop offset=".68" stop-color="#f8c17c"/><stop offset="1" stop-color="#f19269"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#ffe5a6"/><stop offset="1" stop-color="#fcb16a" stop-opacity="0"/></radialGradient>
+ <linearGradient id="dome"><stop stop-color="#8e7951"/><stop offset=".3" stop-color="#3d5950"/><stop offset="1" stop-color="#173d39"/></linearGradient>
+ <path id="min" d="M-8 0l3-102 -6-10v-3h5v-44l-4-8v-3h5v-23l5-21 5 21v23h5v3l-4 8v44h5v3l-6 10L8 0Z"/>
+ <g id="tower"><use href="#min"/><path stroke="#deb975" d="M-10-169h20m-21 55h22M0-210v-12"/><path fill="#fbd087" d="M-3-174v-13l1-2 1 2v13zm0 55v-11l1-2 1 2v11z"/></g>
+ <path id="windows" d="M0 0v-15q0-5 5-9 5 4 5 9V0m5 0v-15q0-5 5-9 5 4 5 9V0m5 0v-15q0-5 5-9 5 4 5 9V0"/>
+ <g id="masjid"><path d="M-90 0v-48h30v-26h120v26h30V0Z"/><path fill="url(#dome)" d="M-51-74C-57-113-18-114 0-137 18-114 57-113 51-74Z"/>
+ <path d="M-56-76H56v5H-56zM-27 0v-66h54V0zM-2-134l2-17 2 17Z"/>
+ <path fill="#ffd483" d="M0-146a6 6 0 1 1 0-12 5 5 0 1 0 5 7q-1 4-5 5"/>
+ <circle cy="-139" r="2.5" fill="#deb975"/>
+ <g fill="#ffcf7c"><use href="#windows" x="-20" y="-35" transform="scale(.92)"/><use href="#windows" x="-79" y="-9"/><use href="#windows" x="39" y="-9"/><path d="M-13 0v-15q0-9 13-15 13 6 13 15V0"/></g></g>
+ <path id="tree" d="M0 0c-13 0-3-39 0-49 4 10 13 49 0 49Z"/>
+ <path id="bird" d="M-10 0q7-2 10 3 1-6 11-8Q2-1 0 6-4 1-10 0"/>
+ <path id="star" d="M0-6 1-1 5 0 1 1 0 6-1 1-5 0-1-1Z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0h920v270H0z"/>
+<ellipse fill="url(#light)" cx="560" cy="155" rx="340" ry="180"/>
+<g fill="#fff4bd"><circle cx="544" cy="155" r="51"/><circle cx="544" cy="155" r="61" fill="none" stroke="#ffefb3" opacity=".5"/>
+<use href="#star" x="385" y="57"/><use href="#star" x="631" y="30"/><use href="#star" x="785" y="67"/>
+<circle cx="0" cy="0" r="0.4"/><circle cx="137" cy="19" r="0.8"/><circle cx="274" cy="76" r="1.2000000000000002"/><circle cx="411" cy="83" r="0.4"/><circle cx="548" cy="40" r="0.8"/><circle cx="685" cy="35" r="1.2000000000000002"/><circle cx="822" cy="68" r="0.4"/><circle cx="39" cy="51" r="0.8"/><circle cx="176" cy="72" r="1.2000000000000002"/><circle cx="313" cy="43" r="0.4"/><circle cx="450" cy="52" r="0.8"/><circle cx="587" cy="11" r="1.2000000000000002"/><circle cx="724" cy="8" r="0.4"/><circle cx="861" cy="43" r="0.8"/><circle cx="78" cy="28" r="1.2000000000000002"/><circle cx="215" cy="51" r="0.4"/><circle cx="352" cy="24" r="0.8"/><circle cx="489" cy="35" r="1.2000000000000002"/><circle cx="626" cy="84" r="0.4"/><circle cx="763" cy="83" r="0.8"/><circle cx="900" cy="32" r="1.2000000000000002"/><circle cx="117" cy="19" r="0.4"/><circle cx="254" cy="44" r="0.8"/><circle cx="391" cy="19" r="1.2000000000000002"/><circle cx="528" cy="32" r="0.4"/><circle cx="665" cy="83" r="0.8"/><circle cx="802" cy="84" r="1.2000000000000002"/><circle cx="19" cy="35" r="0.4"/><circle cx="156" cy="24" r="0.8"/><circle cx="293" cy="51" r="1.2000000000000002"/><circle cx="430" cy="28" r="0.4"/><circle cx="567" cy="43" r="0.8"/><circle cx="704" cy="8" r="1.2000000000000002"/><circle cx="841" cy="11" r="0.4"/><circle cx="58" cy="52" r="0.8"/><circle cx="195" cy="43" r="1.2000000000000002"/><circle cx="332" cy="72" r="0.4"/><circle cx="469" cy="51" r="0.8"/><circle cx="606" cy="68" r="1.2000000000000002"/><circle cx="743" cy="35" r="0.4"/><circle cx="880" cy="40" r="0.8"/><circle cx="97" cy="83" r="1.2000000000000002"/><circle cx="234" cy="76" r="0.4"/></g>
+<g opacity=".35" fill="#ffe2ad"><path d="M370 127l94-5 54 5zm180 9 63-4 70 4zm135-52 107-8 28 4 54 4zm-399 4 83-4 38 4zM415 152l70-3 83 3z"/></g>
+<path fill="#986f58" opacity=".55" d="M0 150L343 138 462 176 519 167 569 179 721 132 747 148 846 109 920 130V270H0Z"/>
+<path fill="#657066" d="M0 134l364 35 59-17 91 42 106-17 106 15 194-68v146H0z"/>
+<g fill="#465f55"><use href="#tower" transform="translate(443 210) scale(.42)"/><use href="#masjid" transform="translate(390 203) scale(.45)"/><use href="#tower" transform="translate(352 211) scale(.5)"/><use href="#tree" x="480" y="218"/><path d="M0 164q435-5 536 53l207-31 177-15v99H0z"/></g>
+<g fill="#183e39">
+<use href="#tower" transform="translate(660 237) scale(.92)"/><use href="#tower" transform="translate(828 233) scale(.82)"/>
+<use href="#tower" transform="translate(602 249) scale(.6)"/><use href="#tower" transform="translate(879 235) scale(.66)"/>
+<use href="#masjid" transform="translate(747 238) scale(1.13)"/>
+<use href="#masjid" transform="translate(654 238) scale(.54)"/><use href="#masjid" transform="translate(840 238) scale(.54)"/>
+<use href="#tree" x="590" y="226"/><use href="#tree" x="578" y="238"/><use href="#tree" x="895" y="216"/>
+<path d="M0 193Q214 134 492 230L627 217 683 220 720 214 865 228 920 183V270H0Z"/>
+<use href="#bird" transform="translate(494 68) scale(.8)"/><use href="#bird" transform="translate(521 84) scale(.6)"/><use href="#bird" transform="translate(465 86) scale(.54)"/><use href="#bird" transform="translate(572 63) scale(.5)"/></g>
+<g fill="#0c302d"><path d="M0 215Q270 186 481 245T920 203V270H0Z"/>
+<use href="#tree" transform="translate(230 230) scale(0.6)"/><use href="#tree" transform="translate(246 230) scale(0.87)"/><use href="#tree" transform="translate(262 230) scale(1.1400000000000001)"/><use href="#tree" transform="translate(278 230) scale(1.4100000000000001)"/><use href="#tree" transform="translate(294 230) scale(0.6)"/><use href="#tree" transform="translate(310 230) scale(0.87)"/><use href="#tree" transform="translate(326 230) scale(1.1400000000000001)"/><use href="#tree" transform="translate(838 248) scale(1.4100000000000001)"/><use href="#tree" transform="translate(850 248) scale(0.6)"/><use href="#tree" transform="translate(862 248) scale(0.87)"/><use href="#tree" transform="translate(874 248) scale(1.1400000000000001)"/><use href="#tree" transform="translate(886 248) scale(1.4100000000000001)"/><use href="#tree" transform="translate(898 248) scale(0.6)"/><use href="#tree" transform="translate(910 248) scale(0.87)"/><use href="#tree" transform="translate(922 248) scale(1.1400000000000001)"/></g><defs><linearGradient id="fade"><stop stop-color="#113d39"/><stop offset=".38" stop-color="#113d39" stop-opacity="0"/></linearGradient></defs><path fill="url(#fade)" d="M0 0h920v270H0z"/></svg>
